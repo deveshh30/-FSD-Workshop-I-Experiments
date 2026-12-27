@@ -9,6 +9,10 @@ const studentFields = ['rollNo', 'name', 'age', 'branch'];
 
 app.use(express.json());
 
+app.get('/', (request, response) => {
+  response.status(200).type('text').send('Student API is running');
+});
+
 function asyncHandler(handler) {
   return (request, response, next) => {
     Promise.resolve(handler(request, response, next)).catch(next);

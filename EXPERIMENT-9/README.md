@@ -16,6 +16,7 @@ in MongoDB.
 
 | Method | Path | Purpose |
 | --- | --- | --- |
+| `GET` | `/` | API status |
 | `POST` | `/students` | Create a student; returns `201` |
 | `GET` | `/students` | List students |
 | `PUT` | `/students/:id` | Update supplied student fields |
